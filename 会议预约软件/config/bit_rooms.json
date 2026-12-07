@@ -1,0 +1,213 @@
+{
+  "campus": "北京理工大学中关村校区",
+  "building": "主楼",
+  "checked_on": "2026-11-26",
+  "scope": "公开资料可核实的会议空间线索，包含主楼尾楼；不是校方现行完整可预约清单。房间容量、设备现状、管理归属和开放权限须由管理员核实。",
+  "rooms": [
+    {
+      "key": "bit-main-132",
+      "name": "主楼尾楼132会议室",
+      "number": "132",
+      "location": "中关村校区 · 主楼一层尾楼132",
+      "floor": "1层",
+      "evidence_date": "2014-10-17",
+      "notes": "校方讲座预告明确写为主楼一层尾楼132会议室，现用途及开放权限待核实。主楼与尾楼同号房间不能直接等同，正式录入前须核对具体位置。",
+      "sources": [
+        {
+          "title": "能源与环境政策研究中心 · Eric Martinot教授学术报告",
+          "url": "https://ceep.bit.edu.cn/xsjlyhz/xshdyg/dc0cff4c3eaa4db3822e21a0430fe98a.htm",
+          "date": "2014-10-17",
+          "type": "校方资料"
+        }
+      ]
+    },
+    {
+      "key": "bit-main-133",
+      "name": "主楼133会议室",
+      "number": "133",
+      "location": "中关村校区 · 主楼133",
+      "floor": "楼层待确认",
+      "evidence_date": "2024-06-03",
+      "notes": "校方2024年活动报道使用主楼133会议室名称。历史报道也出现主楼尾楼133及133学术报告厅，是否为同一空间待管理员确认，不重复建房间。活动人数不作为容量。",
+      "sources": [
+        {
+          "title": "校内课题组 · 微纳加工中心学术交流会",
+          "url": "https://shuailonglab.bit.edu.cn/sysyqsb/abd9f604ec8f4f00ad580e52a23bbf3a.htm",
+          "date": "2024-06-03",
+          "type": "校方资料"
+        },
+        {
+          "title": "学校新闻网 · 第一梯次学科建设规划评审会",
+          "url": "https://www.bit.edu.cn/xww/zhxw/a114838.htm",
+          "date": "2015-06-23",
+          "type": "历史名称线索"
+        }
+      ]
+    },
+    {
+      "key": "bit-main-135",
+      "name": "主楼135会议室",
+      "number": "135",
+      "location": "中关村南大街5号 · 主楼135",
+      "floor": "楼层待确认",
+      "evidence_date": "2024-11-29",
+      "notes": "公开招标文件将其列为开标地点。现有证据为招标文件转载，需补充校方确认；不能据此推定对学院开放。",
+      "sources": [
+        {
+          "title": "人工智能研究生课程建设服务招标文件 · 第4页",
+          "url": "https://weekly.zbtb.org.cn/2024/29eeac440e928ab.pdf",
+          "date": "2024-11-29",
+          "type": "招标文件转载，日期为发售起始日"
+        }
+      ]
+    },
+    {
+      "key": "bit-main-216",
+      "name": "主楼216会议室",
+      "number": "216",
+      "location": "中关村校区 · 主楼216",
+      "floor": "楼层待确认",
+      "evidence_date": "2026-03-30",
+      "notes": "经济学院2026年3月26日国际化合作交流研讨会使用此会议室。当前管理归属、容量及是否纳入本系统待确认。",
+      "sources": [
+        {
+          "title": "经济学院 · 国际化合作交流研讨会",
+          "url": "https://soe.bit.edu.cn/xyxw/c73134b182b94b0e89eb559b7a44e6e3.htm",
+          "date": "2026-03-30",
+          "type": "校方资料"
+        }
+      ]
+    },
+    {
+      "key": "bit-main-234",
+      "name": "主楼234会议室",
+      "number": "234",
+      "location": "中关村校区 · 主楼234",
+      "floor": "楼层待确认",
+      "evidence_date": "2025-03-15",
+      "notes": "2020年校方报道明确称234会议室，2025年校友俱乐部工作会议再次使用主楼234。",
+      "sources": [
+        {
+          "title": "管理学院 · MBA人力资源俱乐部战略规划工作会议",
+          "url": "https://som.bit.edu.cn/gdt/273c8734d66d4f32913ea54bb2a29769.htm",
+          "date": "2025-03-15",
+          "type": "校方资料"
+        },
+        {
+          "title": "管理学院 · 校友沙龙暨校友学堂第13期",
+          "url": "https://som.bit.edu.cn/gbjgxy/xyhd/8cc3e054f4e345478e785c38ce53b745.htm",
+          "date": "2020-12-13",
+          "type": "校方资料"
+        }
+      ]
+    },
+    {
+      "key": "bit-main-240",
+      "name": "主楼240会议室",
+      "number": "240",
+      "location": "中关村校区 · 主楼240",
+      "floor": "楼层待确认",
+      "evidence_date": "2026-04-28",
+      "notes": "2026年校工会报道明确称240会议室。2021年资料称其为金融实验室，并介绍显示、视频及收音设备；设备现状待现场核实，不直接作为当前配置。",
+      "sources": [
+        {
+          "title": "校工会 · 管理学院第一届双代会",
+          "url": "https://gonghui.bit.edu.cn/jcgh/a22bc8fee9064bed90c179282b0bb93f.htm",
+          "date": "2026-04-28",
+          "type": "校方资料"
+        },
+        {
+          "title": "管理学院 · 金融实验室投入使用",
+          "url": "https://som.bit.edu.cn/gbxwzx/xyyw/0abc46052fff4e17895a44b7cd5b2d21.htm",
+          "date": "2021-09-01",
+          "type": "历史设施线索"
+        }
+      ]
+    },
+    {
+      "key": "bit-main-241",
+      "name": "主楼241会议室",
+      "number": "241",
+      "location": "中关村校区 · 主楼241",
+      "floor": "楼层待确认",
+      "evidence_date": "2023-03-17",
+      "notes": "2023年校方培训报道明确称241会议室，其他历史资料也称学术报告厅；当前名称及用途由管理员确认。",
+      "sources": [
+        {
+          "title": "管理学院 · 2023年行政管理人员培训",
+          "url": "https://som.bit.edu.cn/gbxwzx/xyyw/fcee70fc3dcd4d01b1bfc2637a8ddbef.htm",
+          "date": "2023-03-17",
+          "type": "校方资料"
+        }
+      ]
+    },
+    {
+      "key": "bit-main-317",
+      "name": "主楼317会议室",
+      "number": "317",
+      "location": "中关村校区 · 主楼317",
+      "floor": "楼层待确认",
+      "evidence_date": "2026-07-07",
+      "notes": "2026年6月30日管理学院名师讲堂第15讲在此举办，报道于7月7日发布。",
+      "sources": [
+        {
+          "title": "管理学院 · 名师讲堂第十五讲",
+          "url": "https://som.bit.edu.cn/gbxwzx/xyyw/61c3872afde144fd8278e81648cae6ff.htm",
+          "date": "2026-07-07",
+          "type": "校方资料"
+        }
+      ]
+    },
+    {
+      "key": "bit-main-324",
+      "name": "主楼324会议室",
+      "number": "324",
+      "location": "中关村校区 · 主楼324",
+      "floor": "楼层待确认",
+      "evidence_date": "2015-09-15",
+      "notes": "2015年校庆官方活动清单列出该会议室。资料较早，需优先核实是否仍为会议室。",
+      "sources": [
+        {
+          "title": "学校75周年校庆 · 学院活动地点清单",
+          "url": "https://www.bit.edu.cn/xww/ztbd/qswznxqztwz/ggdt/a116763.htm",
+          "date": "2015-09-15",
+          "type": "历史校方资料"
+        }
+      ]
+    },
+    {
+      "key": "bit-main-345",
+      "name": "主楼345会议室",
+      "number": "345",
+      "location": "中关村校区 · 主楼345",
+      "floor": "楼层待确认",
+      "evidence_date": "2024-08-21",
+      "notes": "2024年8月20日管理学院本科人才培养方案修订评议会在此召开。参加活动的人数不作为核定容量。",
+      "sources": [
+        {
+          "title": "管理学院 · 2024版培养方案修订评议会",
+          "url": "https://som.bit.edu.cn/gbxwzx/xyyw/2eed936fa19b4fdc9ea7fe9d603cd627.htm",
+          "date": "2024-08-21",
+          "type": "校方资料"
+        }
+      ]
+    },
+    {
+      "key": "bit-main-418",
+      "name": "主楼418会议室",
+      "number": "418",
+      "location": "中关村校区 · 主楼418",
+      "floor": "楼层待确认",
+      "evidence_date": "2020-10-27",
+      "notes": "2020年10月23日管理学院午间学术分享会在此举行，报道于10月27日发布。",
+      "sources": [
+        {
+          "title": "管理学院 · 午间学术分享会2020年第2期",
+          "url": "https://som.bit.edu.cn/gbxwzx/gbxzbg/b188719.htm",
+          "date": "2020-10-27",
+          "type": "历史校方资料"
+        }
+      ]
+    }
+  ]
+}
